@@ -205,14 +205,14 @@ export function intersection<A>(
   return (me, that?) => {
     if (that === undefined) {
       const intersectionE = intersection(E)
-      return (that) => intersectionE(that, me)
+      return (that) => intersectionE(me, that)
     }
     if (isEmpty(me) || isEmpty(that)) {
       return empty
     }
     const r = new Set<A>()
     me.forEach((e) => {
-      if (elemE(e, that)) {
+      if (elemE(that, e)) {
         r.add(e)
       }
     })
