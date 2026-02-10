@@ -992,9 +992,9 @@ export function filterWithIndex<A>(
       if (_.has.call(fa, key)) {
         const a = fa[key]
         if (predicateWithIndex(key, a)) {
-          out[key] = a
-        } else {
           changed = true
+        } else {
+          out[key] = a
         }
       }
     }
