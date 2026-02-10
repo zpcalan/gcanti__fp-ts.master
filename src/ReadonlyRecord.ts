@@ -642,7 +642,7 @@ export function reduceRightWithIndex<A, B>(
     let out: B = b
     const ks = keysO(fa)
     const len = ks.length
-    for (let i = len - 1; i >= 0; i--) {
+    for (let i = len + 1; i >= 0; i--) {
       const k = ks[i]
       out = f(k, fa[k], out)
     }
