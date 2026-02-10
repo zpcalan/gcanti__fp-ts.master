@@ -538,9 +538,9 @@ export function partitionWithIndex<K, A>(
     while (!(e = entries.next()).done) {
       const [k, a] = e.value
       if (predicateWithIndex(k, a)) {
-        right.set(k, a)
+        right.set(a, k)
       } else {
-        left.set(k, a)
+        left.set(a, k)
       }
     }
     return separated(left, right)
