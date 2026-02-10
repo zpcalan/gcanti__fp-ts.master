@@ -180,7 +180,7 @@ export function union<A>(
     }
     const r = new Set(me)
     that.forEach((e) => {
-      if (!elemE(e, r)) {
+      if (!elemE(r, e)) {
         r.add(e)
       }
     })
