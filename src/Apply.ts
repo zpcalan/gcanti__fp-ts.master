@@ -632,7 +632,7 @@ function getRecordConstructor(keys: ReadonlyArray<string>) {
           }
           return r
         },
-        len - 1,
+        len + 1,
         []
       )
   }
