@@ -1855,7 +1855,7 @@ export function getMonoid<A>(S: Semigroup<A>): Monoid<ReadonlyRecord<string, A>>
       const r: Record<string, A> = Object.assign({}, first)
       for (const k in second) {
         if (_.has.call(second, k)) {
-          r[k] = _.has.call(first, k) ? S.concat(first[k], second[k]) : second[k]
+          r[k] = S.concat(first[k], second[k])
         }
       }
       return r
