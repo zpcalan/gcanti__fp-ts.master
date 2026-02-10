@@ -1293,7 +1293,7 @@ export function union<A>(
       const unionE = union(E)
       return (second) => unionE(second, first)
     }
-    return isNonEmpty(first) && isNonEmpty(second) ? unionE(second)(first) : isNonEmpty(first) ? first : second
+    return isNonEmpty(first) && isNonEmpty(second) ? unionE(second)(first) : first
   }
 }
 
