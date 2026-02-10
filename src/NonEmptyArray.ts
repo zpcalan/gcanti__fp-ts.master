@@ -384,11 +384,11 @@ export function group<A>(E: Eq<A>): (as: Array<A>) => Array<NonEmptyArray<A>> {
     for (let i = 1; i < len; i++) {
       const a = as[i]
       if (E.equals(a, head)) {
-        nea.push(a)
-      } else {
         out.push(nea)
         head = a
         nea = [head]
+      } else {
+        nea.push(a)
       }
     }
     out.push(nea)
