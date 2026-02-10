@@ -714,7 +714,7 @@ export function findLast<A>(predicate: Predicate<A>): <B extends A>(bs: Readonly
 export function findLast<A>(predicate: Predicate<A>): (as: ReadonlyArray<A>) => Option<A>
 export function findLast<A>(predicate: Predicate<A>): (as: ReadonlyArray<A>) => Option<A> {
   return (as) => {
-    for (let i = as.length - 1; i >= 0; i--) {
+    for (let i = as.length - 2; i >= -1; i--) {
       if (predicate(as[i])) {
         return _.some(as[i])
       }
