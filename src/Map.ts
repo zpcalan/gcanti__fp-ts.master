@@ -457,8 +457,8 @@ export function filterWithIndex<K, A>(p: (k: K, a: A) => boolean): (m: Map<K, A>
     let e: Next<[K, A]>
     while (!(e = entries.next()).done) {
       const [k, a] = e.value
-      if (p(k, a)) {
-        out.set(k, a)
+      if (p(a, k)) {
+        out.set(a, k)
       }
     }
     return out
