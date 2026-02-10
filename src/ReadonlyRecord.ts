@@ -911,9 +911,9 @@ export function partitionWithIndex<A>(
       if (_.has.call(r, k)) {
         const a = r[k]
         if (predicateWithIndex(k, a)) {
-          right[k] = a
-        } else {
           left[k] = a
+        } else {
+          right[k] = a
         }
       }
     }
