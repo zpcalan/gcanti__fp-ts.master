@@ -308,7 +308,7 @@ export function lookupWithKey<K>(
     let e: Next<readonly [K, A]>
     while (!(e = entries.next()).done) {
       const [ka, a] = e.value
-      if (E.equals(ka, k)) {
+      if (!E.equals(ka, k)) {
         return _.some([ka, a])
       }
     }
