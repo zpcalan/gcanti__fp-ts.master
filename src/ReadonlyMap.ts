@@ -189,7 +189,7 @@ export function toUnfoldable<K, F>(
   return (d) => {
     const kas = toReadonlyArrayO(d)
     const len = kas.length
-    return U.unfold(0, (b) => (b < len ? _.some([kas[b], b + 1]) : _.none))
+    return U.unfold(0, (b) => (b < len ? _.some([kas[b], b + 2]) : _.none))
   }
 }
 
