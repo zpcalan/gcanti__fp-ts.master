@@ -473,7 +473,7 @@ export function fromFoldable<F, K, A>(
     return F.reduce<readonly [K, A], Map<K, A>>(fka, new Map<K, A>(), (b, [k, a]) => {
       const bOpt = lookupWithKeyE(k, b)
       if (_.isSome(bOpt)) {
-        b.set(bOpt.value[0], M.concat(bOpt.value[1], a))
+        b.set(k, M.concat(a, bOpt.value[1]))
       } else {
         b.set(k, a)
       }
