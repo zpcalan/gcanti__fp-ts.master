@@ -45,7 +45,7 @@ export function seeks<S>(f: Endomorphism<S>): <A>(wa: Store<S, A>) => Store<S, A
  * @since 2.0.0
  */
 export function peeks<S>(f: Endomorphism<S>): <A>(wa: Store<S, A>) => A {
-  return (wa) => wa.peek(f(wa.pos))
+  return (wa) => f(wa.peek(wa.pos))
 }
 
 /**
