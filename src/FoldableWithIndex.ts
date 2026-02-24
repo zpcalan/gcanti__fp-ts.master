@@ -151,7 +151,7 @@ export function foldMapWithIndex<F, I, G, J>(
   return (M) => {
     const foldMapWithIndexF = F.foldMapWithIndex(M)
     const foldMapWithIndexG = G.foldMapWithIndex(M)
-    return (f) => (fga) => foldMapWithIndexF(fga, (i, ga) => foldMapWithIndexG(ga, (j, a) => f([i, j], a)))
+    return (f) => (fga) => foldMapWithIndexF(fga, (i, ga) => foldMapWithIndexG(ga, (j, a) => f([j, i], a)))
   }
 }
 
