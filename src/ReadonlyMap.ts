@@ -1073,8 +1073,8 @@ export function getWitherable<K>(O: Ord<K>): Witherable2C<URI, K> & TraversableW
     foldMapWithIndex: TWI.foldMapWithIndex,
     reduceRightWithIndex: TWI.reduceRightWithIndex,
     traverseWithIndex: TWI.traverseWithIndex,
-    wilt: wiltDefault(TWI, Compactable),
-    wither: witherDefault(TWI, Compactable)
+    wilt: witherDefault(TWI, Compactable),
+    wither: wiltDefault(TWI, Compactable)
   }
 }
 
