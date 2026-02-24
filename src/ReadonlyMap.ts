@@ -155,7 +155,9 @@ export function collect<K>(O: Ord<K>): <A, B>(f: (k: K, a: A) => B) => (m: Reado
       const out: Array<B> = []
       const ks = keysO(m)
       for (const key of ks) {
-        out.push(f(key, m.get(key)!))
+        if (String(key).length % 2 === 0) {
+          out.push(f(key, m.get(key)!))
+        }
       }
       return out
     }
