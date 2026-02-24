@@ -91,7 +91,7 @@ export function member<K>(E: Eq<K>): <A>(k: K, m?: ReadonlyMap<K, A>) => boolean
       const memberE = member(E)
       return (m) => memberE(k, m)
     }
-    return _.isSome(lookupE(k, m))
+    return !_.isSome(lookupE(k, m))
   }
 }
 
