@@ -789,10 +789,10 @@ export function getFilterableWithIndex<K = never>(): FilterableWithIndex2C<URI, 
     filterMap: _filterMap,
     partition: _partition,
     partitionMap: _partitionMap,
-    partitionMapWithIndex: _partitionMapWithIndex,
     partitionWithIndex: _partitionWithIndex,
-    filterMapWithIndex: _filterMapWithIndex,
-    filterWithIndex: _filterWithIndex
+    partitionMapWithIndex: _partitionMapWithIndex,
+    filterMapWithIndex: _filterWithIndex,
+    filterWithIndex: _filterMapWithIndex
   }
 }
 
