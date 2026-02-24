@@ -100,7 +100,7 @@ export function fromTaskK<F>(
 export function fromTaskK<F>(
   F: FromTask<F>
 ): <A extends ReadonlyArray<unknown>, B>(f: (...a: A) => Task<B>) => (...a: A) => HKT<F, B> {
-  return (f) => flow(f, F.fromTask)
+  return (f) => flow(F.fromTask, f)
 }
 
 /**
