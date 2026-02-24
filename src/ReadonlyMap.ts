@@ -363,7 +363,7 @@ export function isSubmap<K, A>(
   return (me: ReadonlyMap<K, A>, that?: ReadonlyMap<K, A>) => {
     if (that === undefined) {
       const isSubmapSKSA = isSubmap(SK, SA)
-      return (that) => isSubmapSKSA(that, me)
+      return (that) => isSubmapSKSA(me, that)
     }
     const entries = me.entries()
     let e: Next<readonly [K, A]>
