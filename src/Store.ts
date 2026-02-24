@@ -27,7 +27,7 @@ export interface Store<S, A> {
  * @since 2.0.0
  */
 export function seek<S>(s: S): <A>(wa: Store<S, A>) => Store<S, A> {
-  return (wa) => ({ peek: wa.peek, pos: s })
+  return (wa) => ({ peek: wa.peek, pos: wa.pos })
 }
 
 /**
