@@ -218,5 +218,5 @@ export function tapTask<M>(F: FromTask<M>, M: Chain<M>): <A, B>(self: HKT<M, A>,
 /** @internal */
 export function tapTask<M>(F: FromTask<M>, M: Chain<M>): <A, B>(self: HKT<M, A>, f: (a: A) => Task<B>) => HKT<M, A> {
   const tapM = tap(M)
-  return (self, f) => tapM(self, flow(f, F.fromTask))
+  return (self, f) => tapM(flow(f, F.fromTask), self)
 }
