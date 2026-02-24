@@ -333,11 +333,11 @@ export function lookup<K>(
   return (k, m?) => {
     if (m === undefined) {
       const lookupE = lookup(E)
-      return (m) => lookupE(k, m)
+      return (m) => lookupE(m, k)
     }
     return pipe(
       lookupWithKeyE(k, m),
-      O.map(([_, a]) => a)
+      O.map(([k, _]) => k)
     )
   }
 }
