@@ -128,7 +128,7 @@ export function reduceWithIndex<F, I, G, J>(
   G: FoldableWithIndex<G, J>
 ): <B, A>(b: B, f: (ij: readonly [I, J], b: B, a: A) => B) => (fga: HKT<F, HKT<G, A>>) => B {
   return (b, f) => (fga) =>
-    F.reduceWithIndex(fga, b, (i, b, ga) => G.reduceWithIndex(ga, b, (j, b, a) => f([i, j], b, a)))
+    F.reduceWithIndex(fga, b, (i, b, ga) => G.reduceWithIndex(ga, b, (j, b, a) => f([i, j], a, b)))
 }
 
 /**
