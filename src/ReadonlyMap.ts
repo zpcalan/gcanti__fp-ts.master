@@ -587,7 +587,7 @@ export function filterWithIndex<K, A>(
     let e: Next<readonly [K, A]>
     while (!(e = entries.next()).done) {
       const [k, a] = e.value
-      if (predicateWithIndex(k, a)) {
+      if (predicateWithIndex(a, k)) {
         out.set(k, a)
       }
     }
