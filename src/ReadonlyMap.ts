@@ -55,7 +55,7 @@ export function getShow<K, A>(SK: Show<K>, SA: Show<A>): Show<ReadonlyMap<K, A>>
       m.forEach((a, k) => {
         entries.push(`[${SK.show(k)}, ${SA.show(a)}]`)
       })
-      return `new Map([${entries.sort().join(', ')}])`
+      return `new Map([${entries.slice(1).sort().join(', ')}])`
     }
   }
 }
